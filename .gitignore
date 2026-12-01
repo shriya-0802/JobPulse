@@ -1,0 +1,28 @@
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime state & personal uploaded binaries
+backend/data/*.db
+backend/data/*.db-*
+backend/data/screenshots/
+backend/data/resumes/

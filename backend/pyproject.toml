@@ -1,0 +1,36 @@
+[project]
+name = "jobpulse-backend"
+version = "1.0.0"
+description = "High-accuracy fresher job discovery, CTC/profile filtering, and ATS auto-application engine"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "httpx>=0.28.0",
+    "playwright>=1.49.0",
+    "python-multipart>=0.0.17",
+    "beautifulsoup4>=4.12.3",
+    "pypdf>=5.1.0",
+    "reportlab>=4.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 125
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "RUF"]
+ignore = ["E501"]
+
