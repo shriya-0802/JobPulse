@@ -1,4 +1,4 @@
-# JobPulse — Fresher (>8 LPA) Job Discovery & Auto-Apply Platform
+# JobPulse 
 
 A full-stack automation platform built for **Shriya Mohanty** (B.Tech CSE 2026 Fresher, 0 full-time YOE, 2+ internships) that discovers **both already-present and newly-incoming jobs** across public ATS career boards (Greenhouse, Lever, Ashby, Remotive, Arbeitnow), live webhooks/feeds, and Google Sheets (`export?format=xlsx` preserving hyperlinks & Excel dates), applies strict accuracy filtering (**0 YOE fresher eligibility** + **Package > 8 LPA** + **domain/skill profile match**), and automates real ATS applications via Playwright with safe pre-submit review or live auto-submit.
 
