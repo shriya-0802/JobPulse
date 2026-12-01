@@ -354,10 +354,13 @@ async def execute_job_application(
         else:
             launch_args = ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu"] if sys.platform.startswith("linux") else []
             async with async_playwright() as pw:
-                try:
-                    browser = await pw.chromium.launch(channel="chrome", headless=True, args=launch_args)
-                except Exception:
+                if sys.platform.startswith("linux"):
                     browser = await pw.chromium.launch(headless=True, args=launch_args)
+                else:
+                    try:
+                        browser = await pw.chromium.launch(channel="chrome", headless=True, args=launch_args)
+                    except Exception:
+                        browser = await pw.chromium.launch(headless=True, args=launch_args)
                 context = await browser.new_context(viewport={"width": 1280, "height": 900})
                 page = await context.new_page()
                 try:
